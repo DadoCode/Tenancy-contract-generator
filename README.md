@@ -89,9 +89,9 @@ Each is a clean PDF in the agency's own typeface and colours: a full-page brande
 <img src="images/form-management.png" alt="The management agreement form: property, fee and repair limit, landlord, special conditions" width="880">
 </details>
 
-### On a phone, and in the dark
+### On a phone
 
-<img src="images/mobile.png" alt="The studio on a phone: the form and the records list" width="440"> <img src="images/dark-invoice.png" alt="The invoice form in dark mode" width="440">
+<img src="images/mobile.png" alt="The studio on a phone: the form and the records list" width="440">
 
 ---
 
